@@ -1,0 +1,16 @@
+# Commands to use the environment
+
+## 1. Activate the Virtual Environment
+PowerShell:
+.\.venv\Scripts\Activate.ps1
+
+Command Prompt (cmd):
+.\.venv\Scripts\activate.bat
+
+## 2. Run Jupyter Notebook
+After activation:
+jupyter notebook
+
+## 3. Install new dependencies (if needed)
+pip install <package_name>
+pip freeze > requirements.txt
